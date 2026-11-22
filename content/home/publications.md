@@ -4,6 +4,7 @@ draft: false
 weight: 30
 ---
 
+- T. McMichen, Preserving Data Collections in the Compiler, Doctoral Dissertation, Technical Report NU-CS-2026-44, Department of Computer Science, Northwestern University, August, 2026. \[[thesis](papers/NU-CS-2026-44.pdf)\]
 - Y. Su, Automatic Parallel Execution Plan Selection and Tuning, Doctoral Dissertaton, Technical Report NU-CS-2026-24, Department of Computer Science, Northwestern University, June, 2026. \[[thesis](papers/nu-cs-2026-24.pdf)\] 
 - L. Strand, Adaptive Profiling via ML-driven Hardware Counter Orchestration, M.S. Thesis, Technical Report NU-CS-2025-25, Department of Computer Science, Northwestern University, June, 2026.  \[[thesis](https://www.mccormick.northwestern.edu/computer-science/documents/nu-cs-2026-25.pdf)\]
 - M. Wilkins, Y. Guo, R. Thakur, P. Dinda, N. Hardavellas, Practical Machine Learning Autotuning for Large-Scale Collective Communication, IEEE Transactions on Parallel and Distributed
